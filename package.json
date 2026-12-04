@@ -1,0 +1,26 @@
+{
+  "name": "site-ndi",
+  "version": "1.0.0",
+  "description": "Le Chronomusée 2046 — Musée des Réussites de l'Humanité (Nuit de l'Info 2026, 20e édition)",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/florianaubert/Site-NDI.git"
+  },
+  "keywords": ["nuit-de-l-info", "2026", "musee", "typescript"],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/florianaubert/Site-NDI/issues"
+  },
+  "homepage": "https://github.com/florianaubert/Site-NDI#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
